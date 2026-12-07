@@ -3,264 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bishnoi Web Design — वेबसाइट व मोबाइल ऐप सॉल्यूशंस</title>
+  <title>मेरा वेब पेज</title>
   <style>
-    :root {
-      --primary: #0f5132;
-      --secondary: #198754;
-      --accent: #d4af37;
-      --bg: #f4f7f5;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #556070;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: "Segoe UI", Roboto, Arial, sans-serif;
-    }
-
     body {
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    header {
-      background: linear-gradient(135deg, var(--primary), #0b3b24);
-      color: #fff;
-      padding: 36px 20px;
-      text-align: center;
-      border-bottom: 4px solid var(--accent);
-    }
-
-    header h1 {
-      font-size: 2rem;
-      letter-spacing: 0.5px;
-      margin-bottom: 8px;
-    }
-
-    header p {
-      color: #e6f4ea;
-      max-width: 720px;
-      margin: 0 auto 18px;
-      font-size: 1rem;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 20px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .btn-gold {
-      background: var(--accent);
-      color: #111;
-    }
-
-    .btn-outline {
-      border: 1.5px solid #fff;
-      color: #fff;
-    }
-
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 28px 18px;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 22px;
-    }
-
-    .section-title h2 {
-      font-size: 1.55rem;
-      color: var(--primary);
-      margin-bottom: 6px;
-    }
-
-    .section-title p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--card);
-      border-radius: 12px;
-      padding: 18px;
-      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
-      border-top: 3px solid var(--secondary);
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      color: var(--primary);
-      margin-bottom: 6px;
-    }
-
-    .card p {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .contact-box {
-      background: var(--card);
-      border-radius: 14px;
-      padding: 24px;
-      margin-top: 32px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
-      border-left: 5px solid var(--accent);
-    }
-
-    .contact-box h2 {
-      color: var(--primary);
-      margin-bottom: 12px;
-      font-size: 1.35rem;
-    }
-
-    .contact-item {
-      margin: 8px 0;
-      font-size: 0.98rem;
-    }
-
-    footer {
-      text-align: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f1f5f9;
+      color: #1f2937;
       padding: 20px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      margin-top: 24px;
+      margin: 0;
+    }
+    .card {
+      max-width: 600px;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #4b5563;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    button {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    #msg {
+      margin-top: 14px;
+      padding: 12px;
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      display: none;
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Bishnoi Web Design</h1>
-    <p>हर तरह की बिज़नेस वेबसाइट, वेब प्लेटफॉर्म और Android ऐप (APK) सॉल्यूशंस — खेती-किसानी, अपनी दुकान, मुनीमी, स्कूल, डिलीवरी, फैक्ट्री और गेम ऐप्स।</p>
-    <div class="cta-group">
-      <a class="btn btn-gold" href="https://wa.me/919034742555" target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a>
-      <a class="btn btn-outline" href="tel:+919034742555">कॉल करें: +91 90347-42555</a>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="section-title">
-      <h2>हमारी प्रमुख ऐप व वेब सेवाएं</h2>
-      <p>आपके बिज़नेस और ज़रूरत के हिसाब से कस्टम डिज़ाइन व मैनेजमेंट सॉल्यूशंस</p>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <h3>1. बस वाली ऐप (Bus App)</h3>
-        <p>बस रूट, टाइमिंग, सीट/यात्रा विवरण, ऑपरेटर रिकॉर्ड और यात्री जानकारी।</p>
-      </div>
-      <div class="card">
-        <h3>2. गत्ता फैक्ट्री ऐप (Gatta Factory App)</h3>
-        <p>पेपर रोल व प्लाई स्टॉक, साइज़/कटिंग/प्रिंटिंग, प्रोडक्शन और सप्लाई/डिस्पैच हिसाब।</p>
-      </div>
-      <div class="card">
-        <h3>3. स्कूल ऐप (School App)</h3>
-        <p>छात्र विवरण, फीस रिकॉर्ड, अटेंडेंस, टाइमटेबल, होमवर्क और नोटिस।</p>
-      </div>
-      <div class="card">
-        <h3>4. बाइक राइडर / रैपिडो जैसी ऐप</h3>
-        <p>राइड बुकिंग, पिकअप-ड्रॉप, राइड हिस्ट्री, किराया और राइडर ड्यूटी हिसाब।</p>
-      </div>
-      <div class="card">
-        <h3>5. फ़ूड डिलीवरी / Zomato जैसी ऐप</h3>
-        <p>मेन्यू, ऑर्डर प्लेसमेंट, डिलीवरी असाइनमेंट और ऑर्डर स्टेटस ट्रैकिंग।</p>
-      </div>
-      <div class="card">
-        <h3>6. Flipkart / Meesho जैसी शॉपिंग व डिलीवरी ऐप</h3>
-        <p>प्रोडक्ट कैटलॉग, ऑर्डर, डिलीवरी रूट/स्टेटस और रिटर्न/पेमेंट रिकॉर्ड।</p>
-      </div>
-      <div class="card">
-        <h3>7. मुनीमी ऐप (Munimi App)</h3>
-        <p>खाता-बही, उधार-जमा, कस्टमर लेज़र और दैनिक लेन-देन का आसान हिसाब।</p>
-      </div>
-      <div class="card">
-        <h3>8. बैंक व बैंक स्टाफ ऐप</h3>
-        <p>स्टाफ कामकाज, ड्यूटी/शिफ्ट लॉग, ग्राहक पूछताछ और ब्रांच रिपोर्ट।</p>
-      </div>
-      <div class="card">
-        <h3>9. प्राइवेट सेक्टर बिज़नेस ऐप</h3>
-        <p>ऑफिस कामकाज, टीम टास्क और कंपनी मैनेजमेंट सॉल्यूशंस।</p>
-      </div>
-      <div class="card">
-        <h3>10. फ़ील्ड सेल्स व स्टाफ अटेंडेंस ऐप</h3>
-        <p>डेली अटेंडेंस, फ़ील्ड विज़िट रिपोर्ट और टारगेट/फॉलो-अप।</p>
-      </div>
-      <div class="card">
-        <h3>11. अपनी दुकान ऐप (Apni Dukaan App)</h3>
-        <p>दुकान का सामान, ऑनलाइन/काउंटर ऑर्डर, स्टॉक और बिक्री हिसाब।</p>
-      </div>
-      <div class="card">
-        <h3>12. खेती-किसानी ऐप (Kisan App)</h3>
-        <p>मंडी भाव, मौसम, फसल/खाद-बीज जानकारी और किसान हेल्प टूल्स।</p>
-      </div>
-      <div class="card">
-        <h3>13. गेम ऐप्स (Gaming Apps)</h3>
-        <p>मनोरंजन के लिए कैजुअल गेम्स व कस्टम गेमिंग ऐप इंटरफेस।</p>
-      </div>
-      <div class="card">
-        <h3>14. होटल / रेस्टोरेंट ऐप</h3>
-        <p>रूम/टेबल बुकिंग, ऑर्डर, बिलिंग और कस्टमर रिकॉर्ड।</p>
-      </div>
-      <div class="card">
-        <h3>15. ट्रांसपोर्ट व लॉजिस्टिक्स ऐप</h3>
-        <p>माल बुकिंग, ट्रक/वाहन लोड, भाड़ा हिसाब और डिलीवरी रिकॉर्ड।</p>
-      </div>
-      <div class="card">
-        <h3>16. मेडिकल / क्लिनिक व फार्मेसी ऐप</h3>
-        <p>अपॉइंटमेंट, मरीज़/दवा स्टॉक, बिलिंग और रिमाइंडर।</p>
-      </div>
-      <div class="card">
-        <h3>17. रियल एस्टेट / प्रॉपर्टी ऐप</h3>
-        <p>प्लॉट/मकान/दुकान लिस्टिंग, ग्राहक पूछताछ और बुकिंग विवरण।</p>
-      </div>
-      <div class="card">
-        <h3>18. इवेंट व बुकिंग मैनेजमेंट ऐप</h3>
-        <p>बुकिंग शेड्यूल, वेंडर/ग्राहक लिस्ट और पेमेंट हिसाब।</p>
-      </div>
-      <div class="card">
-        <h3>19. न्यूज़ व लोकल / मनोरंजन ऐप</h3>
-        <p>स्थानीय अपडेट, सूचनाएं, कंटेंट और मनोरंजन सेक्शन।</p>
-      </div>
-      <div class="card">
-        <h3>20. कस्टम वेबसाइट व वेब प्लेटफॉर्म / APK</h3>
-        <p>बिज़नेस वेबसाइट, एडमिन डैशबोर्ड और मोबाइल APK सॉल्यूशंस।</p>
-      </div>
-    </div>
-
-    <section class="contact-box" id="contact">
-      <h2>संपर्क करें — Bishnoi Web Design</h2>
-      <div class="contact-item"><strong>बिज़नेस नाम:</strong> Bishnoi Web Design</div>
-      <div class="contact-item"><strong>मोबाइल / WhatsApp:</strong> +91 90347-42555</div>
-      <div class="contact-item"><strong>ईमेल (Email):</strong> praveenjoharbishnoi@gmail.com</div>
-    </section>
-  </main>
-
-  <footer>
-    © Bishnoi Web Design | Call / WhatsApp: +91 90347-42555 | praveenjoharbishnoi@gmail.com
-  </footer>
+  <div class="card">
+    <h1>नमस्ते! यह तैयार HTML फ़ाइल है</h1>
+    <p>यह फ़ाइल सीधे चलाने के लिए तैयार है। नीचे बटन दबाकर देखें।</p>
+    <button onclick="document.getElementById('msg').style.display='block'">चेक करें</button>
+    <div id="msg">बढ़िया! यह HTML पेज बिल्कुल सही चल रहा है।</div>
+  </div>
 </body>
 </html>
